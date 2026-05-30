@@ -12,7 +12,7 @@ builder.Services.AddControllers();
 builder.Services.AddOpenApi();
 
 builder.Services.AddScoped<IVideoGameCharecterService, VideoGameCharecterService>();
-builder.Services.AddDbContext<AppDbContext>(options => options.UseSqlServer());
+builder.Services.AddDbContext<AppDbContext>(options => options.UseSqlServer("DefaultConnection"));
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
